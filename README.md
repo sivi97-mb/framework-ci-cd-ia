@@ -304,9 +304,9 @@ flowchart TD
 
     E2 -.->|"retroalimenta"| A1
 
-    style C4 fill:#cfe2ff,stroke:#0d6efd
-    style C5 fill:#fff3cd,stroke:#d39e00
-    style D4 fill:#d4edda,stroke:#28a745
+    style C4 fill:#000000,stroke:#ffffff
+    style C5 fill:#000000,stroke:#ffffff
+    style D4 fill:#000000,stroke:#ffffff
 ```
 
 ---
@@ -323,8 +323,8 @@ flowchart LR
     D --> E["Human Review"]
     E --> F["Deploy"]
 
-    style D fill:#cfe2ff,stroke:#0d6efd
-    style E fill:#fff3cd,stroke:#d39e00
+    style D fill:#000000,stroke:#ffffff
+    style E fill:#000000,stroke:#ffffff
 ```
 
 ### Checklist del AI Review Gate
@@ -357,10 +357,10 @@ flowchart LR
     F --> H[("Memoria<br/>Organizacional")]
     G --> H
 
-    style D fill:#f8d7da,stroke:#dc3545
-    style E fill:#fff3cd,stroke:#d39e00
-    style F fill:#d4edda,stroke:#28a745
-    style G fill:#cfe2ff,stroke:#0d6efd
+    style D 000000ffffff
+    style E 000000ffffff
+    style F 000000ffffff
+    style G 000000ffffff
 ```
 
 | Score | Categoría | Ejemplos |
@@ -456,3 +456,8 @@ Este proyecto está bajo la licencia [MIT](LICENSE) - consulte el archivo `LICEN
 ---
 
 > **Nota importante**: Este framework garantiza que toda interacción entre desarrolladores, agentes de IA y pipelines mantenga control, trazabilidad y responsabilidad humana sobre decisiones críticas mediante **mecanismos técnicos reales** (permisos denegados a nivel de configuración, hooks, plantillas obligatorias, etc.), no solo mediante instrucciones que podrían ser ignoradas.
+
+
+
+
+
